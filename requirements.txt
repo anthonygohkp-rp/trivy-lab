@@ -1,0 +1,4 @@
+# Outdated Packages with CVE
+Flask==1.0
+requests==2.19.1
+PyYAML==5.1
